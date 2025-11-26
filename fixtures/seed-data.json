@@ -1,0 +1,171 @@
+{
+  "habits": [
+    {
+      "name": "Go for walks",
+      "description": "every day",
+      "habitId": 1741904578050,
+      "createdAt": "2025-03-13T22:22:58.050Z",
+      "updatedAt": "2025-03-13T22:22:58.050Z",
+      "id": "44b92e47-78a3-4f91-977d-1c2052105ac3"
+    },
+    {
+      "name": "Go for walks",
+      "description": "every day",
+      "habitId": 1741906981083,
+      "createdAt": "2025-03-13T23:03:01.083Z",
+      "updatedAt": "2025-03-13T23:03:01.083Z",
+      "id": "8ceb5a02-de12-4008-ab9a-dd9082477a10"
+    },
+    {
+      "name": "Read a book",
+      "description": "30 minutes per day",
+      "habitId": 1741938594175,
+      "createdAt": "2025-03-14T07:49:54.175Z",
+      "updatedAt": "2025-03-14T07:49:54.175Z",
+      "id": "df630b4a-c58a-4bac-8a89-3534d2e9d816"
+    },
+    {
+      "name": "Drink water",
+      "description": "8 glasses per day",
+      "habitId": 1741938595175,
+      "createdAt": "2025-03-14T07:50:54.175Z",
+      "updatedAt": "2025-03-14T07:50:54.175Z",
+      "id": "f66e93b9-3950-4685-b648-51fb54b5863e"
+    },
+    {
+      "name": "Exercise",
+      "description": "Workout for 45 minutes",
+      "habitId": 1741938596175,
+      "createdAt": "2025-03-14T07:51:54.175Z",
+      "updatedAt": "2025-03-14T07:51:54.175Z",
+      "id": "6307f6bf-3cf3-420e-b9ce-bb4ecc361324"
+    },
+    {
+      "name": "Meditation",
+      "description": "10 minutes daily",
+      "habitId": 1741938597175,
+      "createdAt": "2025-03-14T07:52:54.175Z",
+      "updatedAt": "2025-03-14T07:52:54.175Z",
+      "id": "a1765da1-b422-497c-98c5-0042e17b8eda"
+    },
+    {
+      "name": "Journal",
+      "description": "Write down thoughts before bed",
+      "habitId": 1741938598175,
+      "createdAt": "2025-03-14T07:53:54.175Z",
+      "updatedAt": "2025-03-14T07:53:54.175Z",
+      "id": "cc62409f-5f2c-459a-aa19-25946964df9f"
+    },
+    {
+      "name": "Learn a new word",
+      "description": "Expand vocabulary daily",
+      "habitId": 1741938599175,
+      "createdAt": "2025-03-14T07:54:54.175Z",
+      "updatedAt": "2025-03-14T07:54:54.175Z",
+      "id": "89a415b1-24c8-4863-b46c-4aa8bcc7a141"
+    },
+    {
+      "name": "Practice coding",
+      "description": "Solve one problem daily",
+      "habitId": 1741938600175,
+      "createdAt": "2025-03-14T07:55:54.175Z",
+      "updatedAt": "2025-03-14T07:55:54.175Z",
+      "id": "7710bbba-a8fc-4589-999e-2195c124b7d3"
+    },
+    {
+      "name": "No social media",
+      "description": "Avoid for at least 2 hours",
+      "habitId": 1741938601175,
+      "createdAt": "2025-03-14T07:56:54.175Z",
+      "updatedAt": "2025-03-14T07:56:54.175Z",
+      "id": "31c1015b-e864-4e42-b3a0-fa1c5ffceb5d"
+    },
+    {
+      "name": "Sleep early",
+      "description": "Go to bed before 11 PM",
+      "habitId": 1741938602175,
+      "createdAt": "2025-03-14T07:57:54.175Z",
+      "updatedAt": "2025-03-14T07:57:54.175Z",
+      "id": "fc65d1c1-0c40-4e0e-b29e-e600b6120ccd"
+    },
+    {
+      "name": "Plan tomorrow",
+      "description": "Write down tasks for the next day",
+      "habitId": 1741938603175,
+      "createdAt": "2025-03-14T07:58:54.175Z",
+      "updatedAt": "2025-03-14T07:58:54.175Z",
+      "id": "583c89b2-8969-4ce6-8d3f-a855e2733e9f"
+    }
+  ],
+  "analytics": [
+    {
+      "timestamp": "2025-03-13T22:22:33.319Z",
+      "data": {
+        "message": "Hello from the AppController"
+      },
+      "id": "15a33d30-2009-429b-9d4e-22a167d82c03"
+    },
+    {
+      "timestamp": "2025-03-13T22:22:36.450Z",
+      "data": {
+        "message": "Hello from the AppController"
+      },
+      "id": "87792271-8764-4cb3-802b-f6a0d69b6e09"
+    }
+  ],
+  "users": [
+    {
+      "username": "emma_walker",
+      "email": "emma.walker@example.com",
+      "password": "securePassword123",
+      "firstName": "Emma",
+      "lastName": "Walker",
+      "userId": 1742204280052,
+      "createdAt": "2025-03-17T09:38:00.052Z",
+      "updatedAt": "2025-03-17T09:39:49.548Z",
+      "id": "bf441d24-0b1f-4809-90b2-9b850f2fa6ca"
+    },
+    {
+      "username": "michael.jones",
+      "email": "michael.jones@example.com",
+      "password": "superSecret456",
+      "firstName": "Michael",
+      "lastName": "Jones",
+      "userId": 1742204292975,
+      "createdAt": "2025-03-17T09:38:12.975Z",
+      "updatedAt": "2025-03-17T09:38:12.975Z",
+      "id": "6db4c169-a5ba-4bb5-bdba-bd5318832110"
+    },
+    {
+      "username": "sarahb",
+      "email": "sarah.brown@example.com",
+      "password": "randomPass789",
+      "firstName": "Sarah",
+      "lastName": "Brown",
+      "userId": 1742204302684,
+      "createdAt": "2025-03-17T09:38:22.684Z",
+      "updatedAt": "2025-03-17T09:38:22.684Z",
+      "id": "585731f0-2b12-4cb5-a93f-eba73b42422f"
+    },
+    {
+      "username": "david_smith",
+      "email": "david.smith@example.com",
+      "password": "mypasswordXYZ",
+      "userId": 1742204310919,
+      "createdAt": "2025-03-17T09:38:30.919Z",
+      "updatedAt": "2025-03-17T09:38:30.919Z",
+      "id": "af5462c0-1aa9-415d-af2d-9e8c5a9e9f2b"
+    },
+    {
+      "username": "olivia_t",
+      "email": "olivia.thomas@example.com",
+      "password": "simplePass2024",
+      "firstName": "Olivia",
+      "lastName": "Thomas",
+      "userId": 1742204318577,
+      "createdAt": "2025-03-17T09:38:38.577Z",
+      "updatedAt": "2025-03-17T09:38:38.577Z",
+      "id": "ca568f55-2cbc-4908-9d52-43b3f7f135c2"
+    }
+  ]
+}
